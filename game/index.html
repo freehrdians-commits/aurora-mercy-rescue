@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Mercy — Polar-Night Rescue Flying</title>
+<meta name="description" content="Fly a ski-plane rescue outfit under the aurora: thread beacon gates, drop supply crates to stranded camps, and land back on the fjord ice.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #04101f; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Aurora Mercy: fly a ski-plane rescue sortie over a frozen fjord at night. W and S for throttle, arrow keys to pitch and roll, Space to drop a supply crate, C to change camera."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
